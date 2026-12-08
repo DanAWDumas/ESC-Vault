@@ -1,0 +1,44 @@
+1. Identification
+
+Author: Daniel Dumas
+Affiliation: Independent Researcher, Canada
+Primary Title: True Space Theory – The Vacuum Conversion Hypothesis
+Date: [October 8 2025]
+
+⸻
+
+2. Core Summary (Short Abstract)
+
+The True Space Theory proposes that dark energy, dark matter, and visible matter are three phases of a single, self-transforming vacuum field.
+	•	In its expansive phase, the vacuum manifests as dark energy driving cosmic acceleration.
+	•	In its condensed phase, it becomes dark matter and forms gravitational structures and black holes.
+	•	In its symmetry-broken phase, realized through the Higgs mechanism, it generates particle mass.
+
+The vacuum itself is infinite, eternal, and physically real — the fundamental field of existence.  Big-Bang events are localized phase transitions within this boundless continuum, and black holes serve as reconversion points returning condensed energy to the high-energy True-Space state.  Each universe is an isolated domain of this field, protected by its own energy barrier.  Periodic dark-energy events can excite all stable minima of the field, producing multiple causally isolated universes — a self-contained multiverse.
+
+⸻
+
+3. Concept Summary (Full 10-Section Overview)
+
+(copy from the “Summary of the True Space Theory – The Vacuum Conversion Hypothesis” I gave earlier; it’s the complete version with headings I–X)
+
+⸻
+
+4. Technical Note (Mathematical Outline) True Space Theory – The Vacuum Conversion Hypothesis (Technical Summary)
+Daniel Dumas – Independent Researcher, Canada – [gf3000@gmail.com]
+
+Key field equations, potential:
+\mathcal{L}=\frac{M_{\rm Pl}^2}{2}R+\frac{1}{2}\partial_\mu\Phi\partial^\mu\Phi
+-\lambda(\Phi^2-v^2)^2-\epsilon\Phi
+-\kappa\Phi^2H^\dagger H-\eta\Phi^2\chi^2
+with
+V(\Phi)=\lambda(\Phi^2-v^2)^2+\epsilon\Phi
+Energy exchange:
+\dot{\rho}\Phi+3H(\rho\Phi+p_\Phi)=-Q,\quad
+\dot{\rho}{\rm dm}+3H\rho{\rm dm}=Q
+and Q=\beta H\rho_\Phi.
+Interpretation: vacuum energy converts to dark matter and back; black holes correspond to reverse transitions; Higgs portal demonstrates visible-matter phase.
+
+Predictions: deviations in w(a), structure growth, gravitational-wave background, small curvature-coupling effects.
+
+⸻
